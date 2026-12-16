@@ -16,4 +16,5 @@ A FastAPI backend for natural-language product search across local shops in Keny
 - Supabase authentication and row-level security
 - Docker-free local setup and Render deployment
 
-[View the project](https://github.com/leina54/project-X)
+[View the project](https://github.com/leina
+/project-X)
